@@ -1,7 +1,7 @@
 {
   "identity_events": {
-    "tree_size": 64000,
-    "root": "aeb822d2fda70aa712e423e6c22eb692dfff1f89154d583134aad08bd2ae9640"
+    "tree_size": 64024,
+    "root": "8d583c47b94515b23c465ec880d7cf54debe301a8a4f3cd9841cdc5e79d82f8b"
   },
   "ledger": {
     "tree_size": 11,
